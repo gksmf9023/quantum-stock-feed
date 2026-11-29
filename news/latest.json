@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "last_attempt": {
-    "at": "2026-11-28T21:06:23.937443+00:00",
+    "at": "2026-11-29T21:04:55.675769+00:00",
     "status": "no_updates",
     "reason": null
   },
@@ -88,10 +88,10 @@
     }
   ],
   "briefing": {
-    "report_date": "2026-11-29",
-    "generated_at": "2026-11-29T06:05:17+09:00",
-    "window_start": "2026-11-28T06:03:09+09:00",
-    "window_end": "2026-11-29T06:05:17+09:00",
+    "report_date": "2026-11-30",
+    "generated_at": "2026-11-30T06:04:05+09:00",
+    "window_start": "2026-11-29T06:05:17+09:00",
+    "window_end": "2026-11-30T06:04:05+09:00",
     "status": "no_updates",
     "checked_company_ids": [
       "ionq",
