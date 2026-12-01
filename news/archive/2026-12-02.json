@@ -1,0 +1,140 @@
+{
+  "report_date": "2026-12-02",
+  "generated_at": "2026-12-02T06:05:53+09:00",
+  "window_start": "2026-12-01T06:04:00+09:00",
+  "window_end": "2026-12-02T06:05:53+09:00",
+  "status": "ready",
+  "checked_company_ids": [
+    "ionq",
+    "quantinuum",
+    "rigetti-computing",
+    "d-wave-quantum",
+    "infleqtion",
+    "xanadu",
+    "quantum-computing-inc",
+    "qc-technologies",
+    "horizon-quantum",
+    "sealsq",
+    "arqit-quantum",
+    "btq-technologies",
+    "quantum-emotion",
+    "iqm-quantum-computers",
+    "pasqal",
+    "psiquantum"
+  ],
+  "unavailable_company_ids": [],
+  "items": [
+    {
+      "id": "68ac6918561e821d6284",
+      "company_ids": [
+        "infleqtion"
+      ],
+      "headline": "INFQ, NVIDIA 연구센터에 중성원자 양자컴퓨터 설치 계획",
+      "summary": "Infleqtion과 NVIDIA는 12월 1일 NVIDIA 가속 양자 연구센터에 중성원자 Sqale 시스템을 설치하고, NVQLink로 GB200 NVL72와 연결해 양자 오류정정과 하이브리드 응용을 공동 연구할 계획이라고 밝혔다.",
+      "analysis": "NVIDIA가 설치 계획을 확인했지만, 납품 완료나 상업 계약 금액이 공개된 것은 아니다.",
+      "importance": "high",
+      "sources": [
+        {
+          "title": "Infleqtion IR: Sqale 설치 계획",
+          "url": "https://ir.infleqtion.com/news-events/press-releases/detail/220/infleqtion-to-install-first-neutral-atom-quantum-computer-at-nvidia-accelerated-quantum-research-center-to-advance-quantum-supercomputing",
+          "published_date": "2026-12-01"
+        },
+        {
+          "title": "NVIDIA: 연구센터 설치 계획 확인",
+          "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+          "published_date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "80d798c84dfa9ed361b5",
+      "company_ids": [
+        "pasqal"
+      ],
+      "headline": "PSQL, 실물 양자 프로세서로 분자 분석 실험 공개",
+      "summary": "Pasqal은 12월 1일 실물 중성원자 프로세서로 표준 벤치마크의 분자 188개를 처리했다고 밝혔다. 회사에 따르면 양자 측정 특징을 기존 입력에 추가했을 때 테스트한 AI 모델 구조 6개 중 5개에서 개선이 나타났다. 연구는 NeurIPS 2026 파리 위성 행사에서 발표될 예정이다.",
+      "analysis": "특정 벤치마크의 결과이며, 일반적인 양자 우위나 비용 절감, 상용 성능을 입증한 것은 아니다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "Pasqal IR: 분자 분석 실험",
+          "url": "https://investors.pasqal.com/news-releases/news-release-details/pasqal-researchers-show-neutral-atom-quantum-computing-can-add",
+          "published_date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "ed88d00683a25cf56bd9",
+      "company_ids": [
+        "rigetti-computing"
+      ],
+      "headline": "RGTI, 양자 오류정정 기업 Riverlane에 미화 1,500만 달러 투자",
+      "summary": "Rigetti는 11월 30일 미국 동부시간에 Riverlane 시리즈 D에 미화 1,500만 달러를 투자해 소수 지분을 확보한다고 발표하고 8-K로도 공개했다. 양사는 기존 공동 연구를 넓혀 Riverlane의 Deltaflow를 Rigetti의 Cepheus-1-108Q와 통합할 계획이다.",
+      "analysis": "기존 기술 협력을 강화하는 지분 투자다. 108큐비트 시스템 통합은 계획 단계이며 수주나 매출 증가가 확정된 것은 아니다.",
+      "importance": "high",
+      "sources": [
+        {
+          "title": "Rigetti IR: Riverlane 지분 투자",
+          "url": "https://rigetticomputing.gcs-web.com/news-releases/news-release-details/rigetti-announces-15m-investment-riverlane-accelerate-quantum",
+          "published_date": "2026-11-30"
+        },
+        {
+          "title": "Rigetti: 11월 30일자 Form 8-K",
+          "url": "https://investors.rigetti.com/static-files/c5928804-ceb0-4867-bbf5-52b4052f7a42",
+          "published_date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "ff5279b52ee6a942e197",
+      "company_ids": [
+        "iqm-quantum-computers"
+      ],
+      "headline": "IQMX, 튀르키예 TÜBİTAK에 54큐비트 시스템 공급 계약",
+      "summary": "IQM은 12월 1일 튀르키예 과학기술연구위원회(TÜBİTAK)와 54큐비트 초전도 양자컴퓨터 Radiance R3 구매 계약을 체결했다고 밝혔다. 튀르키예 당국은 2027년 가동을 예정하고 있으며, IQM 발표문에 계약 금액은 공개되지 않았다.",
+      "analysis": "한국 QAI 계약과 별개인 수주다. 계약 금액과 매출 인식 시점은 추가 공시 전까지 판단하기 어렵다.",
+      "importance": "high",
+      "sources": [
+        {
+          "title": "IQM: TÜBİTAK 구매 계약",
+          "url": "https://iqm.tech/press-releases/iqm-to-deploy-turkiyes-largest-quantum-computer-as-the-country-builds-its-quantum-capabilities/",
+          "published_date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "a71980d4c73902a00ba8",
+      "company_ids": [
+        "xanadu"
+      ],
+      "headline": "XNDU, 토론토 새 본사 건물 전체 임대 계약",
+      "summary": "임대인 Hines와 Hazelview는 12월 1일 Xanadu가 토론토 T3 Junction 동관 전체 약 9만 4,000제곱피트를 임차해 2027년 본사로 사용할 예정이라고 밝혔다. 임대료와 계약 기간은 발표에서 공개되지 않았다.",
+      "analysis": "약 600명은 건물 수용 규모로, 채용 계획이 아니다. 임대 조건이 공개되지 않아 비용 영향을 산정할 수 없다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "Hines·Hazelview 발표문: 토론토 본사 임대",
+          "url": "https://thequantuminsider.com/2026/12/01/xanadu-full-building-lease-toronto-headquarters/",
+          "published_date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "64cba08aff8291b882a6",
+      "company_ids": [
+        "arqit-quantum"
+      ],
+      "headline": "ARQQ, 보안 컨설팅 3사와 양자내성암호 전환 파트너 프로그램 출범",
+      "summary": "Arqit은 12월 1일 Avella, Bridewell, Sapphire를 초기 파트너로 발표했다. 컨설팅사가 고객 프로젝트를 맡고 Arqit은 암호 자산을 식별하고 전환 계획을 수립하는 플랫폼과 방법론을 제공한다.",
+      "analysis": "고객 접점을 넓히는 협력이다. 유료 고객 계약이나 매출 규모는 이번 발표에서 공개되지 않았다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "Arqit IR: PQC 전환 파트너 프로그램",
+          "url": "https://ir.arqit.uk/news-events/press-releases/detail/135/arqit-announces-partner-programme-with-leading-cyber-security-consultancies-to-accelerate-post-quantum-cryptography-readiness",
+          "published_date": "2026-12-01"
+        }
+      ]
+    }
+  ]
+}
