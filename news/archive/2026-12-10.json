@@ -1,0 +1,67 @@
+{
+  "report_date": "2026-12-10",
+  "generated_at": "2026-12-10T06:02:41+09:00",
+  "window_start": "2026-12-09T06:06:37+09:00",
+  "window_end": "2026-12-10T06:02:41+09:00",
+  "status": "ready",
+  "checked_company_ids": [
+    "ionq",
+    "quantinuum",
+    "rigetti-computing",
+    "d-wave-quantum",
+    "infleqtion",
+    "xanadu",
+    "quantum-computing-inc",
+    "qc-technologies",
+    "horizon-quantum",
+    "sealsq",
+    "arqit-quantum",
+    "btq-technologies",
+    "quantum-emotion",
+    "iqm-quantum-computers",
+    "pasqal",
+    "psiquantum"
+  ],
+  "unavailable_company_ids": [],
+  "items": [
+    {
+      "id": "288aa33dbbc133fa431b",
+      "company_ids": [
+        "psiquantum"
+      ],
+      "headline": "PsiQuantum, GlobalFoundries와 실리콘 포토닉스 제조 협력 3년 연장",
+      "summary": "PsiQuantum과 GlobalFoundries는 미국 현지 12월 9일 실리콘 포토닉스 협력을 3년 연장하고, 광자·전자 집적회로 개발 및 제조 범위를 확대한다고 발표했다. 양사는 캘리포니아 밀피타스와 일리노이 시카고의 중간 검증용 시스템에 필요한 광자 회로를 개발·공급할 계획이다. PsiQuantum은 뉴욕주 공장의 개발·제조 비용을 포함해 2029년 말까지 이 프로그램의 누적 투자액이 미화 약 3억 6,000만 달러에 이를 것으로 전망했다.",
+      "analysis": "미화 3억 6,000만 달러는 프로그램 누적 투자 전망이지, 이번 계약의 확정 대가나 GlobalFoundries의 확정 매출이 아니다. 이번 발표는 시험 시스템에 필요한 제조 공급망을 확대하는 것이며, 대규모 오류내성 양자컴퓨터의 완성이나 성능을 입증한 것은 아니다.",
+      "importance": "high",
+      "sources": [
+        {
+          "title": "PsiQuantum: 실리콘 포토닉스 협력 연장 발표",
+          "url": "https://www.psiquantum.com/news-import/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership",
+          "published_date": "2026-12-09"
+        },
+        {
+          "title": "GlobalFoundries: 공동 발표와 제조 범위",
+          "url": "https://gf.com/news-and-events/news/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-to-advance-utility-scale-quantum-computing/",
+          "published_date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "7bdf0620cd5abf37300e",
+      "company_ids": [
+        "infleqtion"
+      ],
+      "headline": "INFQ, memQ 양자 네트워크 시험망에 중성원자 기술 채택",
+      "summary": "memQ는 미국 현지 12월 9일, 시카고 Hyde Park Labs에 설치한 양자 네트워크 상호운용성 시험 환경에 Infleqtion의 자기광학 트랩(MOT)을 첫 큐비트 기술로 선정했다고 밝혔다. memQ는 이번 선정이 양사 간 기존 상호운용성 검증 양해각서의 후속 조치라고 설명했다.",
+      "analysis": "협력 계획에서 실제 시험 환경에 쓸 기술을 선정하는 단계로 진전했다. 다만 발표에서 구매 금액과 실험 결과는 공개되지 않았다. 상용 네트워크 수주나 연결 성능 입증으로 볼 수는 없다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "memQ: 양자 네트워크 시험용 중성원자 기술 선정 발표",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418191/0/en/memq-selects-infleqtion-neutral-atom-technology-for-quantum-networking-interoperability-and-validation-testbed.html",
+          "published_date": "2026-12-09"
+        }
+      ]
+    }
+  ]
+}
