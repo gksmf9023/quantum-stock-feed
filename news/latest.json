@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "last_attempt": {
-    "at": "2026-12-10T21:03:25.244072+00:00",
+    "at": "2026-12-11T21:03:53.331917+00:00",
     "status": "ready",
     "reason": null
   },
@@ -88,10 +88,10 @@
     }
   ],
   "briefing": {
-    "report_date": "2026-12-11",
-    "generated_at": "2026-12-11T06:02:15+09:00",
-    "window_start": "2026-12-10T06:02:41+09:00",
-    "window_end": "2026-12-11T06:02:15+09:00",
+    "report_date": "2026-12-12",
+    "generated_at": "2026-12-12T06:03:06+09:00",
+    "window_start": "2026-12-11T06:02:15+09:00",
+    "window_end": "2026-12-12T06:03:06+09:00",
     "status": "ready",
     "checked_company_ids": [
       "ionq",
@@ -114,79 +114,45 @@
     "unavailable_company_ids": [],
     "items": [
       {
-        "id": "4f735adce874fa12cca8",
+        "id": "80e13ab2f280daf14abf",
         "company_ids": [
           "sealsq"
         ],
-        "headline": "LAES, Texas Instruments와 양자내성 반도체 구매·라이선스·개발 계약 체결",
-        "summary": "SEALSQ는 미국 현지 12월 9일 SEC에 제출한 Form 6-K에서 프랑스 자회사가 Texas Instruments(TI)와 양자내성 보안 반도체 관련 구매·기술 라이선스·공동개발 계약 및 부속합의서를 체결했다고 밝혔다. SEALSQ는 7년간 미화 최대 약 5,000만 달러의 매출이 가능하다고 추정했다. 라이선스료의 20%는 서명 시 지급 조건이고, 잔금은 납품·인증·교육 요건 달성에 달려 있다.",
-        "analysis": "미화 5,000만 달러는 확정 수주액이 아니다. TI에 일반적인 최소 구매량 의무가 없으며, 실제 매출은 구매량과 개발·인증 진척에 달려 있다. 부속합의는 특정 조건에서 TI에 계약 대상 기술의 우선매수권을 부여한다. SEALSQ 자체의 인수 계약은 아니다.",
+        "headline": "LAES, FY2026 매출 전망 수정 및 FY2027 미화 4,500만~5,500만 달러 제시",
+        "summary": "SEALSQ는 12월 10일자 발표문을 12월 11일 SEC에 제출했다. 회사는 FY2026 매출 전망을 기존 미화 2,700만~3,600만 달러에서 최소 2,850만 달러로 수정했다. 주요 프로젝트 요건을 충족하면 3,000만 달러에 이를 수 있다고 덧붙였다. FY2027 첫 매출 가이던스는 미화 4,500만~5,500만 달러이며, 협상 중인 QuintessenceLabs 등 잠재 인수의 매출은 포함하지 않았다.",
+        "analysis": "2026년 전망은 기존 범위보다 하한이 높아졌지만, 회사가 제시한 조건부 3,000만 달러는 이전 상단인 3,600만 달러를 밑돈다. 2026년과 2027년 수치 모두 확정 실적이 아니며, 2027년 양자내성 제품의 매출 기여는 고객 검증과 양산 전환에 달려 있다.",
         "importance": "high",
         "sources": [
           {
-            "title": "SEC: SEALSQ Form 6-K, TI 계약 조건과 매출 추정",
-            "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128070/ea0314731-6k_sealsq.htm",
-            "published_date": "2026-12-09"
-          },
-          {
-            "title": "SEALSQ: Texas Instruments 계약 발표",
-            "url": "https://www.sealsq.com/investors/news-releases/sealsq-signs-long-term-purchase-license-and-development-agreements-with-texas-instruments",
-            "published_date": "2026-12-09"
-          }
-        ]
-      },
-      {
-        "id": "5fa8f19093369a0dce6f",
-        "company_ids": [
-          "infleqtion"
-        ],
-        "headline": "INFQ, JPMorganChase와 30개 논리 큐비트로 모의 주택담보대출 편성 실험",
-        "summary": "Infleqtion은 미국 현지 12월 10일 JPMorganChase와 중성원자 양자컴퓨터 Sqale에서 주택담보대출 편성 문제를 실험했다고 밝혔다. 연구팀은 물리 큐비트 80개에 인코딩한 논리 큐비트 30개로 모의 대출 9건을 3개 묶음에 배정했다. 조건을 만족한 표본 중 가장 좋은 해는 모형의 이론상 최대 가치 대비 89.7%에 도달했다.",
-        "analysis": "기존 30개 논리 큐비트의 수를 늘린 발표가 아니라, 그 자원으로 금융 최적화 문제를 실험한 결과다. 89.7%는 모의 문제의 목적함수 기준이며, 실제 수익률이나 고전 알고리즘 대비 우위가 아니다.",
-        "importance": "normal",
-        "sources": [
-          {
-            "title": "Infleqtion IR: JPMorganChase 공동 실험 발표",
-            "url": "https://ir.infleqtion.com/news-events/press-releases/detail/223/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem",
+            "title": "SEC: SEALSQ Form 6-K 첨부 매출 전망 발표문",
+            "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128714/ea031520701ex99-1.htm",
             "published_date": "2026-12-10"
           },
           {
-            "title": "arXiv: 공동 연구 사전공개본(제출일)",
-            "url": "https://arxiv.org/abs/2612.14493",
-            "published_date": "2026-12-09"
+            "title": "SEALSQ IR: FY2026 전망 수정 및 FY2027 가이던스",
+            "url": "https://www.sealsq.com/investors/news-releases/sealsq-expects-fy2026-revenue-of-at-least-28.5-million-increasing-by-56-as-compared-to-fy2025",
+            "published_date": "2026-12-10"
           }
         ]
       },
       {
-        "id": "d37f82f1afb90c2fa86e",
+        "id": "54c4a4a63f0e5141148a",
         "company_ids": [
-          "horizon-quantum"
+          "pasqal"
         ],
-        "headline": "HQ, Carbon 알고리즘 합성 시연 및 양자 오류정정 코드 500개 개발 발표",
-        "summary": "Horizon Quantum은 미국 현지 12월 9일자 SEC 제출 첨부 발표문에서 개발 환경 Triple Alpha에 적용할 알고리즘 합성 기능 Carbon을 Q2B Chicago에서 시연했다고 밝혔다. 회사는 C·C++·Python·Rust·Fortran으로 작성한 코드에서 알고리즘을 자동으로 구성하는 기능을 시연하고, 최대 250큐비트 규모를 대상으로 새 양자 오류정정 코드 500개를 개발했다고 발표했다.",
-        "analysis": "250큐비트는 회사가 설명한 코드 설계 규모이며, 해당 규모에서 오류정정을 실기로 검증했다는 뜻은 아니다. 별도로 보고한 IBM 120큐비트 장비 실험은 제어 신호 간 간섭을 측정한 시연이다.",
+        "headline": "PSQL, 중성원자 양자컴퓨터용 레이저 개발 사업 LIGHT4Q 참여",
+        "summary": "Pasqal은 프랑스 현지 12월 11일 산업 공동연구 사업 LIGHT4Q에 참여해 차세대 레이저의 요구 사양을 정하고 자사 프로세서에서 성능을 검증할 계획이라고 밝혔다. 주관 기관 Institut d’Optique는 12월 10일 프랑스 국립연구청과 산업 파트너가 절반씩 분담하는 144만 유로에 누벨아키텐 지역 지원 40만 유로가 더해진다고 밝혔다. 사업은 2027년 3월 1일부터 4년간 진행될 예정이다.",
+        "analysis": "공개된 금액은 공동연구 사업 예산이며 Pasqal에 배정된 보조금이나 수주액이 아니다. 이번 발표는 연구 착수 계획으로, 새 레이저나 양자 프로세서의 성능이 개선됐음을 입증하지 않는다.",
         "importance": "normal",
         "sources": [
           {
-            "title": "SEC: Horizon Quantum Form 6-K 첨부 기술 발표",
-            "url": "https://www.sec.gov/Archives/edgar/data/2088256/000121390026128087/ea031488801ex99-1.htm",
-            "published_date": "2026-12-09"
-          }
-        ]
-      },
-      {
-        "id": "ec42eaf3efa483e38089",
-        "company_ids": [
-          "quantum-emotion"
-        ],
-        "headline": "QNC, 양자내성 VPN을 AWS·Google Cloud 마켓플레이스에 출시",
-        "summary": "Quantum eMotion은 캐나다 현지 12월 10일 양자내성 VPN·방화벽 제품 eShield-Q VPN Gateway를 AWS Marketplace와 Google Cloud Marketplace에서 구매하고 배포할 수 있게 됐다고 발표했다. Microsoft Azure Marketplace는 향후 입점 예정으로 구분했다.",
-        "analysis": "11월 제품 소개에 이어 실제 구매 채널이 열린 것이다. 마켓플레이스 등록은 AWS나 Google의 직접 구매 계약이 아니며, 고객 수와 매출은 공개되지 않았다.",
-        "importance": "normal",
-        "sources": [
+            "title": "Pasqal: LIGHT4Q 참여와 프로세서 검증 계획",
+            "url": "https://www.pasqal.com/blog/light4q-advancing-laser-technologies-to-scale-neutral-atom-quantum-computing/",
+            "published_date": "2026-12-11"
+          },
           {
-            "title": "Quantum eMotion: AWS·Google Cloud 마켓플레이스 출시 발표",
-            "url": "https://www.quantumemotion.com/press-release/152/quantum-emotions-eshield-q-vpn-gateway-now-available-on-aws-marketplace-and-google-cloud-marketplac",
+            "title": "Institut d’Optique: LIGHT4Q 사업 범위 및 연구 예산",
+            "url": "https://www.institutoptique.fr/actualites/light4q-maitriser-les-technologies-laser-pour-les-ordinateurs-quantiques-de-demain",
             "published_date": "2026-12-10"
           }
         ]
