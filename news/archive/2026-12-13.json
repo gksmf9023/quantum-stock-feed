@@ -1,0 +1,62 @@
+{
+  "report_date": "2026-12-13",
+  "generated_at": "2026-12-13T05:57:19+09:00",
+  "window_start": "2026-12-12T06:03:06+09:00",
+  "window_end": "2026-12-13T05:57:19+09:00",
+  "status": "ready",
+  "checked_company_ids": [
+    "ionq",
+    "quantinuum",
+    "rigetti-computing",
+    "d-wave-quantum",
+    "infleqtion",
+    "xanadu",
+    "quantum-computing-inc",
+    "qc-technologies",
+    "horizon-quantum",
+    "sealsq",
+    "arqit-quantum",
+    "btq-technologies",
+    "quantum-emotion",
+    "iqm-quantum-computers",
+    "pasqal",
+    "psiquantum"
+  ],
+  "unavailable_company_ids": [],
+  "items": [
+    {
+      "id": "f5ad0f918f2fe7cbb99d",
+      "company_ids": [
+        "quantinuum"
+      ],
+      "headline": "QNT, 클래스 A 보통주 최대 126,998,257주 재매각 최종 투자설명서 제출",
+      "summary": "Quantinuum은 미국 현지 12월 11일 SEC에 Form 424B3 투자설명서를 제출했다. 앞서 제출한 등록신고서와 재매각 대상 수량은 동일하다. 미국 상무부가 보유한 2,369,528주와 Honeywell 측이 보유한 지분 단위를 교환할 때 받을 수 있는 최대 124,628,729주가 대상이다. Honeywell 측이 교환하면 그와 같은 수의 클래스 B 보통주가 소각된다.",
+      "analysis": "이번에 새로 확인된 것은 최종 투자설명서 제출이다. 최대 수량 전부가 실제로 매각됐다는 뜻은 아니며, 재매각 대금도 Quantinuum으로 들어가지 않는다. 기존 지분의 교환과 재매각은 향후 시장에 나오는 클래스 A 물량을 늘릴 수 있지만, 실제 매도 시점과 물량은 확인되지 않았다.",
+      "importance": "high",
+      "sources": [
+        {
+          "title": "SEC: Quantinuum 재매각 투자설명서 Form 424B3",
+          "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026078680/quantinuum-424b3.htm",
+          "published_date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "372c9e6a28999e06f2aa",
+      "company_ids": [
+        "sealsq"
+      ],
+      "headline": "LAES, 기존 PIPE 가격보호 조항으로 WISeSat 주식 1,073,216주 추가 수령",
+      "summary": "SEALSQ는 미국 현지 12월 11일 SEC에 제출한 Form 6-K에서 WISeSat.Space Holdings 보통주 1,073,216주를 이날 추가로 받았다고 밝혔다. 지난 10월 1일 종결된 미화 1,000만 달러 규모의 기존 사모투자(PIPE)에 붙은 가격보호 조건이 충족돼, 계약상 최대 추가 수량이 발행됐다.",
+      "analysis": "SEALSQ가 기존 투자 계약에 따라 상대 회사 주식을 받은 것이다. SEALSQ 자체의 신주 발행이나 신규 현금 유입은 아니며, 주식 수 증가만으로 투자 회수액이 확정되지는 않는다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "SEC: SEALSQ Form 6-K, WISeSat 추가 주식 발행 및 수령",
+          "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128952/ea0315190-6k_sealsq.htm",
+          "published_date": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}
