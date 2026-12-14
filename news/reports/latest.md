@@ -1,6 +1,6 @@
 # 양자주 아침 브리핑 · 2026-12-15
 
-작성: 2026-12-15T06:05:18+09:00
+작성: 2026-12-15T06:06:30+09:00
 조사 구간: 2026-12-14T06:01:49+09:00 ~ 2026-12-15T06:05:18+09:00
 상태: 조사 완료
 
@@ -44,4 +44,10 @@ Q/C Technologies는 12월 14일 SEC에 제출한 최종 위임장에서 12월 30
 ## XNDU, 신임 CFO에 전 SkyWater 재무책임자 Steve Manko 선임
 XNDU
 
-Xanadu는 12월 14일 SEC에 제출한 6-K에서 Michael Trzupek이 회사를 떠나고 Steve Manko가 12월 11일자로 CFO에 취임했다고 밝혔다. 회사에 따르면 Manko는 SkyWater Technology의 전 CFO다. 같은 날 제출한 두 건의 투자설명서 보충본은 이 6-K를 반영한 것으로, 별도의 신규 조달 발표는 아니다.
+Xanadu는 12월 14일 SEC에 제출한 6-K에서 Michael Trzupek이 회사를 떠나고 Steve Manko가 12월 11일자로 CFO에 취임했다고 밝혔다. 회사에 따르면 Manko는 SkyWater Technology의 전 CFO다. 같은 날 제출한 두 건의 투자설명서 보충본은 이 6-K를 기존 투자설명서에 반영했다.
+
+분석자의 해석: 두 보충본에서 CFO 교체 외에 별도의 신규 자금조달은 확인되지 않는다.
+
+- 출처: [Xanadu IR: SEC 6-K 및 CFO 교체 발표](https://investors.xanadu.ai/static-files/2674eb81-c861-4e42-895f-b19fdf959cfd) (2026-12-14)
+- 출처: [SEC: Xanadu 투자설명서 보충본(333-296148)](https://www.sec.gov/Archives/edgar/data/2097163/000121390026129109/ea031478201-424b3_xanadu.htm) (2026-12-14)
+- 출처: [SEC: Xanadu 투자설명서 보충본(333-295256)](https://www.sec.gov/Archives/edgar/data/2097163/000121390026129111/ea031478202-424b3_xanadu.htm) (2026-12-14)
