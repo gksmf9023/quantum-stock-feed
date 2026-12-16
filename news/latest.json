@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "last_attempt": {
-    "at": "2026-12-16T05:02:42.576976+00:00",
+    "at": "2026-12-16T21:00:18.553311+00:00",
     "status": "ready",
     "reason": null
   },
@@ -88,10 +88,10 @@
     }
   ],
   "briefing": {
-    "report_date": "2026-12-16",
-    "generated_at": "2026-12-16T14:01:18+09:00",
-    "window_start": "2026-12-15T06:05:18+09:00",
-    "window_end": "2026-12-16T14:01:18+09:00",
+    "report_date": "2026-12-17",
+    "generated_at": "2026-12-17T05:59:50+09:00",
+    "window_start": "2026-12-16T14:01:18+09:00",
+    "window_end": "2026-12-17T05:59:50+09:00",
     "status": "ready",
     "checked_company_ids": [
       "ionq",
@@ -114,89 +114,92 @@
     "unavailable_company_ids": [],
     "items": [
       {
-        "id": "6edd47dec075f4c9e62e",
+        "id": "97425587a6137f0015d3",
         "company_ids": [
-          "quantinuum"
+          "sealsq"
         ],
-        "headline": "QNT, 미화 4,000만 달러 투자 상대가 광부품 제조사 Monarch Quantum이라고 공개",
-        "summary": "Quantinuum은 12월 15일 기존에 공시한 미화 4,000만 달러 규모 선순위 담보부 전환사채 투자의 상대가 Monarch Quantum이라고 밝혔다. 회사에 따르면 이번 투자는 차세대 이온트랩 시스템용 레이저·광학 모듈 협력을 확대하기 위한 것으로, 미국 CHIPS 연구개발 지원금과 별개로 자체 자금을 썼다. 미화 2,000만 달러를 추가 투자할 수 있는 옵션도 포함됐다.",
-        "analysis": "추가 미화 2,000만 달러는 확정 집행액이 아니다. 이번 공개는 기존 투자의 세부 내용이며, 시스템 상용화 일정 달성이나 신규 매출을 뜻하지 않는다.",
+        "headline": "LAES, 미화 1억 5,000만 달러 직접 공모 계약 및 기존 워런트 행사가 인하 발표",
+        "summary": "SEALSQ는 미국 동부시간 12월 15일 21:10(한국시간 12월 16일 11:10) 기관투자자들과 보통주 5,000만 주 또는 이를 대신하는 선납형 워런트를 주당 미화 3.00달러 기준으로 매각하는 계약을 체결했다고 발표했다. 비용 차감 전 조달 예정액은 미화 1억 5,000만 달러다. 회사는 거래 종결 시 기존 Class D 워런트(최대 53,333,332주)의 행사가를 미화 9.25달러에서 5.60달러로 낮추기로 했다.",
+        "analysis": "회사 예상 종결일은 12월 17일 전후이며 조건이 남아 있다. 이번 공모의 주식 또는 선납형 워런트와 기존 Class D 워런트는 별개다. 행사가 인하 자체가 기존 워런트의 행사나 신주 발행을 의미하지는 않는다.",
         "importance": "high",
         "sources": [
           {
-            "title": "Quantinuum: Monarch Quantum 전략 투자 발표",
-            "url": "https://www.quantinuum.com/press-releases/quantinuum-announces-strategic-investment-in-monarch-quantum-to-strengthen-u-s-supply-chain-for-utility-scale-quantum-computing",
+            "title": "SEALSQ: 직접 공모 발표 및 배포 시각",
+            "url": "https://www.globenewswire.com/news-release/2026/12/16/3422310/0/en/sealsq-announces-150-0-million-registered-direct-offering.html",
             "published_date": "2026-12-15"
           }
         ]
       },
       {
-        "id": "07e22c31558b4aba7301",
+        "id": "157f51df13429a9ecb4e",
+        "company_ids": [
+          "d-wave-quantum"
+        ],
+        "headline": "QBTS, 첫 17큐비트 게이트형 시스템에 미화 1,500만 달러 구매계약",
+        "summary": "D-Wave는 12월 16일 미국 코네티컷주 민관협력 조직 QuantumCT가 17큐비트 게이트형 양자컴퓨터를 미화 1,500만 달러에 구매하기로 했다고 SEC 8-K에서 밝혔다. 회사에 따르면 첫 게이트형 시스템은 가동 중이며, 단일·이중 큐비트 게이트 보정을 마치고 오류 검출·정정 연산을 테스트하고 있다.",
+        "analysis": "기존 어닐링 시스템과 별개인 첫 게이트형 판매계약이다. 공개 자료에는 납품 일정과 매출 인식 시점이 명시되지 않았고, 오류정정 연산을 평가 중이라는 설명은 내결함성 입증과 다르다.",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "SEC: D-Wave 8-K, QuantumCT 구매계약",
+            "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/qbts-20261216.htm",
+            "published_date": "2026-12-16"
+          },
+          {
+            "title": "D-Wave: QuantumCT 구매계약 및 시스템 가동 발표",
+            "url": "https://www.dwavequantum.com/news/quantumct-enters-15m-purchase-agreement-d-wave-gate-model-quantum-computer",
+            "published_date": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "id": "72dd6e7f2cc3b08e7aa4",
         "company_ids": [
           "btq-technologies"
         ],
-        "headline": "BTQ, 미화 3,000만 달러 직접 공모 종결 및 신주 15,748,031주 발행",
-        "summary": "BTQ는 전날 브리핑에서 가격 확정을 다룬 기관투자자 대상 직접 공모가 12월 15일 종결됐다고 SEC 6-K 첨부자료에서 밝혔다. 투자자들은 보통주 15,748,031주와 동일한 수량의 주식을 살 수 있는 워런트를 취득했다. 워런트 행사가격은 주당 미화 2.286달러다.",
-        "analysis": "미화 3,000만 달러는 비용 차감 전 조달액이다. 보통주 발행은 완료됐지만 별도 워런트로 인한 추가 희석은 실제 행사 여부에 달려 있다.",
+        "headline": "BTQ, 다우데이타와 한국 독점 유통 조건서 체결",
+        "summary": "BTQ는 12월 16일 다우데이타와 양자 에뮬레이션 플랫폼 MIMIQ의 국내 독점 유통 및 서울 합작법인 설립을 위한 구속력 있는 조건서에 서명했다고 밝혔다. 본계약을 체결하면 BTQ가 받을 최소 라이선스료는 2년 차 미화 250만 달러, 3년 차 미화 600만 달러로, 합계 미화 850만 달러다. 1년 차 최소 지급액은 없다.",
+        "analysis": "조건서에 서명했지만 최소 지급액, 독점 유통과 합작법인은 본계약 체결 등을 전제로 한다. 미화 850만 달러를 확정 수주나 인식된 매출로 볼 수 없다.",
         "importance": "high",
         "sources": [
           {
-            "title": "SEC: BTQ 직접 공모 종결 보도자료(6-K 첨부)",
-            "url": "https://www.sec.gov/Archives/edgar/data/1821866/000127956926001159/ex991.htm",
-            "published_date": "2026-12-15"
+            "title": "SEC: BTQ 6-K 첨부, 다우데이타 조건서 발표",
+            "url": "https://www.sec.gov/Archives/edgar/data/1821866/000127956926001164/ex991.htm",
+            "published_date": "2026-12-16"
           }
         ]
       },
       {
-        "id": "3b9b77ab4d14304d11f3",
+        "id": "0f6aebf1a0827f65e62d",
         "company_ids": [
-          "rigetti-computing",
-          "iqm-quantum-computers",
-          "d-wave-quantum"
+          "xanadu"
         ],
-        "headline": "미국 BIS, 일부 양자·반도체 장비와 기술의 수출통제 발효",
-        "summary": "미국 상무부 산업안보국(BIS)의 잠정 최종규칙이 12월 15일 연방관보에 게재돼 같은 날 발효됐다. 대형 헬륨 냉각 시스템, 일부 극저온 회로설계 소프트웨어와 초안정 광공진기, 일부 반도체 후면 전력공급 설계 소프트웨어·기술이 대상이다. 대상 품목의 수출·재수출·현지 이전에는 제한된 예외를 제외하고 전 세계 목적지에 허가 요건이 적용된다.",
-        "analysis": "극저온 하드웨어를 사용하는 초전도·어닐링 분야에서 해외 장비 조달과 설치 시 품목별 해당 여부를 확인할 사안이다. RGTI·IQMX·QBTS의 특정 장비가 규제 기준을 충족하는지, 납기나 비용에 영향이 있는지는 확인되지 않았다.",
-        "importance": "high",
-        "sources": [
-          {
-            "title": "미국 연방관보: BIS 양자·반도체 기술 수출통제 규칙",
-            "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-            "published_date": "2026-12-15"
-          }
-        ]
-      },
-      {
-        "id": "b98882517557c4311da5",
-        "company_ids": [
-          "iqm-quantum-computers"
-        ],
-        "headline": "IQMX, 에든버러 양자 오류정정 연구거점과 150큐비트 시험설비 계획 공개",
-        "summary": "IQM은 12월 15일 영국 ProQure 사업을 지원하기 위해 2027년 에든버러에 양자 오류정정 연구거점을 열 계획이라고 밝혔다. 회사에 따르면 FabriQ 컨소시엄은 150큐비트 초전도 시험설비를 EPCC에 설치해 슈퍼컴퓨터와 연동하고 영국 국립양자컴퓨팅센터의 독립 평가를 받을 예정이다.",
-        "analysis": "기존 컨소시엄 계약의 이행 계획을 구체화한 발표다. 약 1,400만 영국 파운드(부가세 포함)는 컨소시엄 전체 계약액이며, 연구거점 개소와 시험설비 가동은 아직 계획 단계다.",
+        "headline": "XNDU, 내결함성 양자 프로그램 개발 도구 PennyLane 2.0 공개 베타",
+        "summary": "Xanadu는 12월 16일 오픈소스 PennyLane 2.0을 공개 베타로 배포했다고 밝혔다. 회사에 따르면 자원 추정과 컴파일을 한 흐름에서 수행할 수 있고, Backline 연동을 통해 프로그램 실행 중 고전 하드웨어의 오류정정 디코더를 호출할 수 있다.",
+        "analysis": "개발 소프트웨어의 공개 베타다. 하드웨어에서 대규모 내결함성 연산을 실증했거나 정식판을 출시했다는 뜻은 아니다.",
         "importance": "normal",
         "sources": [
           {
-            "title": "IQM: 에든버러 연구거점과 FabriQ 시험설비 계획",
-            "url": "https://iqm.tech/press-releases/iqm-selected-to-lead-gbp-14-million-quantum-computing-consortium-as-part-of-uk-governments-proqure-program-announces-plans-to-open-a-new-rd-hub-in-edinburgh-to-support-the-project/",
-            "published_date": "2026-12-15"
+            "title": "Xanadu IR: PennyLane 2.0 공개 베타 발표",
+            "url": "https://investors.xanadu.ai/news-releases/news-release-details/xanadu-accelerates-its-path-utility-scale-major-upgrade",
+            "published_date": "2026-12-16"
           }
         ]
       },
       {
-        "id": "942009fc62992b280265",
+        "id": "49a4d506377af0b4a439",
         "company_ids": [
-          "psiquantum"
+          "ionq"
         ],
-        "headline": "PsiQuantum, 호주 BRIJ와 신약 탐색 공동연구 양해각서 발표",
-        "summary": "광자 분야 비교기업 PsiQuantum은 12월 15일 호주 퀸즐랜드의 Boggo Road Innovation Junction(BRIJ)과 양해각서를 맺었다고 밝혔다. 두 기관은 화학·분자생물학 과제를 선정하고 양자·고전 컴퓨팅을 결합한 신약 탐색 연구를 추진할 계획이다.",
-        "analysis": "연구 협력 단계로, 유상 계약 금액이나 장비 주문, 신약 개발 성과는 발표되지 않았다.",
+        "headline": "IONQ, 인도과학원과 양자컴퓨팅 공동센터 설립 양해각서",
+        "summary": "IonQ는 12월 16일 벵갈루루의 인도과학원(IISc)과 양자컴퓨팅 공동센터 설립을 위한 양해각서를 맺었다고 밝혔다. 발표에는 승인된 연구 과제에 대한 Amazon Braket을 통한 IonQ 시스템 접근, 연구자 교육, 공동 응용 연구 계획이 포함됐다.",
+        "analysis": "이번 발표에 장비 구매, 계약 금액 또는 센터 개소 일정은 공개되지 않았다.",
         "importance": "normal",
         "sources": [
           {
-            "title": "PsiQuantum: BRIJ 신약 탐색 연구협력 발표",
-            "url": "https://www.psiquantum.com/news-import/psiquantum-and-boggo-road-innovation-junction-brij-partner-to-advance-quantum-and-classical-computings-applications-for-drug-discovery",
-            "published_date": "2026-12-15"
+            "title": "IonQ: 인도과학원과 공동센터 양해각서 발표",
+            "url": "https://www.ionq.com/news/ionq-and-indian-institute-of-science-sign-memorandum-of-understanding-to-establish-quantum-center-of-excellence-in-india",
+            "published_date": "2026-12-16"
           }
         ]
       }
