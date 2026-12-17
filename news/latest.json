@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "last_attempt": {
-    "at": "2026-12-16T21:00:18.553311+00:00",
+    "at": "2026-12-17T20:59:38.779455+00:00",
     "status": "ready",
     "reason": null
   },
@@ -88,10 +88,10 @@
     }
   ],
   "briefing": {
-    "report_date": "2026-12-17",
-    "generated_at": "2026-12-17T05:59:50+09:00",
-    "window_start": "2026-12-16T14:01:18+09:00",
-    "window_end": "2026-12-17T05:59:50+09:00",
+    "report_date": "2026-12-18",
+    "generated_at": "2026-12-18T05:59:06+09:00",
+    "window_start": "2026-12-17T05:59:50+09:00",
+    "window_end": "2026-12-18T05:59:06+09:00",
     "status": "ready",
     "checked_company_ids": [
       "ionq",
@@ -114,92 +114,121 @@
     "unavailable_company_ids": [],
     "items": [
       {
-        "id": "97425587a6137f0015d3",
+        "id": "eceb8cc46b62f443c197",
+        "company_ids": [
+          "arqit-quantum"
+        ],
+        "headline": "ARQQ, FY2026 매출 미화 99만 달러 확정·영업현금 유출 증가",
+        "summary": "Arqit은 12월 17일 2026년 9월 30일 종료 회계연도 실적을 발표했다. 매출은 미화 99만 달러로 전년 53만 달러 대비 약 87% 증가했으며, 매출 발생 계약은 7건에서 15건으로 늘었다. SEC 20-F에 따르면 당기순손실은 미화 5,371.8만 달러, 영업활동 현금 순유출은 4,148.2만 달러(전년 2,955.3만 달러), 기말 현금 및 현금성자산은 5,082만 달러다. 회사는 PQC 전환 솔루션 계약 2건의 매출 인식이 FY2027 상반기에 시작될 것이라고 밝혔다.",
+        "analysis": "매출 성장에도 영업현금소진 규모가 크다. 2026년 9월 말 현금과 FY2026 영업현금 유출을 단순 비교한 runway는 약 1.23년이며, 이후 조달·지출 변화는 반영하지 않았다.",
+        "importance": "high",
+        "sources": [
+          {
+            "title": "SEC: Arqit FY2026 연차보고서(20-F)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1859690/000110465926138101/arqq-20260930x20f.htm",
+            "published_date": "2026-12-17"
+          },
+          {
+            "title": "Arqit IR: FY2026 실적 발표",
+            "url": "https://ir.arqit.uk/news-events/press-releases/detail/137/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026",
+            "published_date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "id": "38064fcb99bcb84a4cff",
         "company_ids": [
           "sealsq"
         ],
-        "headline": "LAES, 미화 1억 5,000만 달러 직접 공모 계약 및 기존 워런트 행사가 인하 발표",
-        "summary": "SEALSQ는 미국 동부시간 12월 15일 21:10(한국시간 12월 16일 11:10) 기관투자자들과 보통주 5,000만 주 또는 이를 대신하는 선납형 워런트를 주당 미화 3.00달러 기준으로 매각하는 계약을 체결했다고 발표했다. 비용 차감 전 조달 예정액은 미화 1억 5,000만 달러다. 회사는 거래 종결 시 기존 Class D 워런트(최대 53,333,332주)의 행사가를 미화 9.25달러에서 5.60달러로 낮추기로 했다.",
-        "analysis": "회사 예상 종결일은 12월 17일 전후이며 조건이 남아 있다. 이번 공모의 주식 또는 선납형 워런트와 기존 Class D 워런트는 별개다. 행사가 인하 자체가 기존 워런트의 행사나 신주 발행을 의미하지는 않는다.",
+        "headline": "LAES, 공모 세부 구조와 예상 순조달액 미화 1억 4,070만 달러 공시",
+        "summary": "SEALSQ가 12월 17일 제출한 6-K와 투자설명서 보충본에 따르면, 앞서 발표한 공모는 보통주 2,600만 주(주당 미화 3.00달러)와 보통주 최대 2,400만 주를 살 수 있는 선납형 워런트(개당 미화 2.9999달러, 잔여 행사가 0.0001달러)로 구성된다. 회사가 추산한 비용 차감 후 순조달액은 미화 약 1억 4,070만 달러다.",
+        "analysis": "투자설명서상 거래 직후 보통주 수는 250,602,996주, 선납형 워런트 전량 행사 시 274,602,996주로 예상된다. 기존 Class D 워런트 행사는 제외한 수치다. 조사 시점까지 공모 종결은 확인되지 않았다.",
         "importance": "high",
         "sources": [
           {
-            "title": "SEALSQ: 직접 공모 발표 및 배포 시각",
-            "url": "https://www.globenewswire.com/news-release/2026/12/16/3422310/0/en/sealsq-announces-150-0-million-registered-direct-offering.html",
-            "published_date": "2026-12-15"
-          }
-        ]
-      },
-      {
-        "id": "157f51df13429a9ecb4e",
-        "company_ids": [
-          "d-wave-quantum"
-        ],
-        "headline": "QBTS, 첫 17큐비트 게이트형 시스템에 미화 1,500만 달러 구매계약",
-        "summary": "D-Wave는 12월 16일 미국 코네티컷주 민관협력 조직 QuantumCT가 17큐비트 게이트형 양자컴퓨터를 미화 1,500만 달러에 구매하기로 했다고 SEC 8-K에서 밝혔다. 회사에 따르면 첫 게이트형 시스템은 가동 중이며, 단일·이중 큐비트 게이트 보정을 마치고 오류 검출·정정 연산을 테스트하고 있다.",
-        "analysis": "기존 어닐링 시스템과 별개인 첫 게이트형 판매계약이다. 공개 자료에는 납품 일정과 매출 인식 시점이 명시되지 않았고, 오류정정 연산을 평가 중이라는 설명은 내결함성 입증과 다르다.",
-        "importance": "high",
-        "sources": [
-          {
-            "title": "SEC: D-Wave 8-K, QuantumCT 구매계약",
-            "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/qbts-20261216.htm",
-            "published_date": "2026-12-16"
+            "title": "SEC: SEALSQ 공모 계약 및 증권 조건(6-K)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130319/ea0315741-6k_sealsq.htm",
+            "published_date": "2026-12-17"
           },
           {
-            "title": "D-Wave: QuantumCT 구매계약 및 시스템 가동 발표",
-            "url": "https://www.dwavequantum.com/news/quantumct-enters-15m-purchase-agreement-d-wave-gate-model-quantum-computer",
-            "published_date": "2026-12-16"
+            "title": "SEC: SEALSQ 투자설명서 보충본(424B5, 12월 17일 제출)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130325/ea0315689-424b5_sealsq.htm",
+            "published_date": "2026-12-17"
           }
         ]
       },
       {
-        "id": "72dd6e7f2cc3b08e7aa4",
+        "id": "0a7d9827edc25aa197c4",
         "company_ids": [
-          "btq-technologies"
+          "quantinuum"
         ],
-        "headline": "BTQ, 다우데이타와 한국 독점 유통 조건서 체결",
-        "summary": "BTQ는 12월 16일 다우데이타와 양자 에뮬레이션 플랫폼 MIMIQ의 국내 독점 유통 및 서울 합작법인 설립을 위한 구속력 있는 조건서에 서명했다고 밝혔다. 본계약을 체결하면 BTQ가 받을 최소 라이선스료는 2년 차 미화 250만 달러, 3년 차 미화 600만 달러로, 합계 미화 850만 달러다. 1년 차 최소 지급액은 없다.",
-        "analysis": "조건서에 서명했지만 최소 지급액, 독점 유통과 합작법인은 본계약 체결 등을 전제로 한다. 미화 850만 달러를 확정 수주나 인식된 매출로 볼 수 없다.",
+        "headline": "QNT, Helios에서 최대 1,000회 논리 T 게이트 연산 연구 공개",
+        "summary": "Quantinuum과 JPMorganChase 연구진은 12월 17일 arXiv 신규 목록에 공개된 연구에서 Helios로 거리 5 컬러 코드의 오류정정 주기당 논리 메모리 오류율 약 0.008%를 관측했다고 보고했다. 거리 3 대비 약 절반이다. 최대 1,000회 논리 T 게이트를 수행한 실험은 약 6분 및 물리적 이중 큐비트 게이트 약 20만 회에 이르렀다. 별도 논문에서는 64큐비트 시간발전 벤치마크에 보조 큐비트 8개를 사용해 실행 시간과 단계당 오류를 각각 약 절반으로 낮췄다고 보고했다.",
+        "analysis": "오류정정 코드 확대와 회로 구성 개선의 실험적 진전이다. 두 연구는 심사 전 논문이며, 임의의 대규모 응용에서 같은 성능이나 상업적 양자 우위가 성립한다는 증거는 아니다.",
         "importance": "high",
         "sources": [
           {
-            "title": "SEC: BTQ 6-K 첨부, 다우데이타 조건서 발표",
-            "url": "https://www.sec.gov/Archives/edgar/data/1821866/000127956926001164/ex991.htm",
-            "published_date": "2026-12-16"
-          }
-        ]
-      },
-      {
-        "id": "0f6aebf1a0827f65e62d",
-        "company_ids": [
-          "xanadu"
-        ],
-        "headline": "XNDU, 내결함성 양자 프로그램 개발 도구 PennyLane 2.0 공개 베타",
-        "summary": "Xanadu는 12월 16일 오픈소스 PennyLane 2.0을 공개 베타로 배포했다고 밝혔다. 회사에 따르면 자원 추정과 컴파일을 한 흐름에서 수행할 수 있고, Backline 연동을 통해 프로그램 실행 중 고전 하드웨어의 오류정정 디코더를 호출할 수 있다.",
-        "analysis": "개발 소프트웨어의 공개 베타다. 하드웨어에서 대규모 내결함성 연산을 실증했거나 정식판을 출시했다는 뜻은 아니다.",
-        "importance": "normal",
-        "sources": [
+            "title": "arXiv: Magic gates below the color code threshold (12월 17일 신규 공개)",
+            "url": "https://arxiv.org/abs/2612.27134",
+            "published_date": "2026-12-17"
+          },
           {
-            "title": "Xanadu IR: PennyLane 2.0 공개 베타 발표",
-            "url": "https://investors.xanadu.ai/news-releases/news-release-details/xanadu-accelerates-its-path-utility-scale-major-upgrade",
-            "published_date": "2026-12-16"
+            "title": "arXiv: Experimental advantages from tunable space-time tradeoffs in quantum circuits (12월 17일 신규 공개)",
+            "url": "https://arxiv.org/abs/2612.27216",
+            "published_date": "2026-12-17"
           }
         ]
       },
       {
-        "id": "49a4d506377af0b4a439",
+        "id": "0b1d92763d0f08cf35c5",
         "company_ids": [
           "ionq"
         ],
-        "headline": "IONQ, 인도과학원과 양자컴퓨팅 공동센터 설립 양해각서",
-        "summary": "IonQ는 12월 16일 벵갈루루의 인도과학원(IISc)과 양자컴퓨팅 공동센터 설립을 위한 양해각서를 맺었다고 밝혔다. 발표에는 승인된 연구 과제에 대한 Amazon Braket을 통한 IonQ 시스템 접근, 연구자 교육, 공동 응용 연구 계획이 포함됐다.",
-        "analysis": "이번 발표에 장비 구매, 계약 금액 또는 센터 개소 일정은 공개되지 않았다.",
+        "headline": "IONQ, Oxford Ionics 참여 연구에서 다중 큐비트 이온 간 직접 게이트 시연",
+        "summary": "옥스퍼드대와 IonQ 산하 Oxford Ionics 소속 연구진이 참여한 논문이 12월 17일 arXiv 신규 목록에 공개됐다. 연구진은 바륨 이온 2개에 각각 큐비트 2개를 저장하고, 이온 간 선택적 게이트를 구현했다. 두 큐비트 및 네 큐비트 얽힘 상태를 생성했으며 논문에 보고된 상태 충실도는 약 91~92%다.",
+        "analysis": "이온 하나에 여러 큐비트를 저장하는 방식의 소규모 실험이다. 동료평가 전 결과로, 상용 IonQ 시스템의 성능 개선이나 내결함성 연산 달성을 뜻하지 않는다.",
         "importance": "normal",
         "sources": [
           {
-            "title": "IonQ: 인도과학원과 공동센터 양해각서 발표",
-            "url": "https://www.ionq.com/news/ionq-and-indian-institute-of-science-sign-memorandum-of-understanding-to-establish-quantum-center-of-excellence-in-india",
-            "published_date": "2026-12-16"
+            "title": "arXiv: Native two-qubit gates between ions hosting multiple qubits (12월 17일 신규 공개)",
+            "url": "https://arxiv.org/html/2612.26643v1",
+            "published_date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "id": "21b81ccbb08e26a587fe",
+        "company_ids": [
+          "pasqal"
+        ],
+        "headline": "PSQL, 사우디 HUMAIN과 양자·AI 클라우드 통합 양해각서 체결",
+        "summary": "Pasqal과 사우디 국부펀드(PIF) 계열 HUMAIN은 12월 17일 양자컴퓨팅 서비스를 HUMAIN Cloud와 통합하기 위한 양해각서를 발표했다. 양사는 사우디에서 가동 중인 Pasqal의 중성원자 시스템 SA1과 HPC·AI 서비스를 연결하고 금융, 에너지, 물류 분야 응용을 검토할 계획이다.",
+        "analysis": "기존 장비의 서비스 활용 확대 계획이며, 신규 장비 판매나 유상 사용 계약 금액은 발표되지 않았다.",
+        "importance": "normal",
+        "sources": [
+          {
+            "title": "Pasqal: HUMAIN 클라우드 통합 양해각서",
+            "url": "https://www.pasqal.com/newsroom/pasqal-and-humain-announce-mou-to-enable-quantum-computing-integration-into-humain-cloud/",
+            "published_date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "id": "063c0c4ea52a036b2c51",
+        "company_ids": [
+          "ionq",
+          "pasqal",
+          "d-wave-quantum"
+        ],
+        "headline": "IONQ·PSQL·QBTS, 한국 산업용 양자컴퓨팅 플랫폼 큐브릿지에서 접근 가능",
+        "summary": "산업통상부와 연세대 양자사업단은 12월 17일 산업용 양자컴퓨팅 플랫폼 Q-Bridge의 기업 대상 서비스를 처음 공개했다. 산업부에 따르면 이용 기업은 연세대의 IBM 시스템 외에 클라우드로 연결된 IONQ·PSQL·QBTS 시스템을 연구 목적에 따라 선택할 수 있다.",
+        "analysis": "국내 산업 연구에서 세 회사의 시스템을 이용할 수 있는 경로다. 해당 발표만으로 신규 수주 금액이나 세 회사의 매출 증가가 확정된 것은 아니다.",
+        "importance": "normal",
+        "sources": [
+          {
+            "title": "산업통상부: 큐브릿지 기업 대상 서비스 공개",
+            "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/990dbc38356bc76aac1e194970545dfc",
+            "published_date": "2026-12-17"
           }
         ]
       }
