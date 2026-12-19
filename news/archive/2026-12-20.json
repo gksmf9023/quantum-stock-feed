@@ -1,0 +1,45 @@
+{
+  "report_date": "2026-12-20",
+  "generated_at": "2026-12-20T06:04:27+09:00",
+  "window_start": "2026-12-19T05:59:47+09:00",
+  "window_end": "2026-12-20T06:04:27+09:00",
+  "status": "ready",
+  "checked_company_ids": [
+    "ionq",
+    "quantinuum",
+    "rigetti-computing",
+    "d-wave-quantum",
+    "infleqtion",
+    "xanadu",
+    "quantum-computing-inc",
+    "qc-technologies",
+    "horizon-quantum",
+    "sealsq",
+    "arqit-quantum",
+    "btq-technologies",
+    "quantum-emotion",
+    "iqm-quantum-computers",
+    "pasqal",
+    "psiquantum"
+  ],
+  "unavailable_company_ids": [],
+  "items": [
+    {
+      "id": "869ac69eac9389c90808",
+      "company_ids": [
+        "quantinuum"
+      ],
+      "headline": "QNT, CEO 보통주 21,625주 매각 예정 공시",
+      "summary": "미국 동부시간 12월 18일 장 마감 후 제출된 SEC Form 144에 따르면 Quantinuum의 CEO 겸 이사 Rajeeb Hazra는 보통주 21,625주를 매각할 예정이라고 신고했다. 공시상 예상 매각일은 12월 18일이며, 해당 주식의 평가액은 미화 1,259,440달러다. 주식은 6월 4일 제한조건부 주식보상(RSU)을 통해 취득했으며, 공시에는 9월 14일 사전 거래계획 채택일이 기재돼 있다.",
+      "analysis": "경영진 보유 주식의 매각 가능 물량을 확인할 수 있는 공시다. 실제 매각 체결이나 실현 대금은 이 신고만으로 확정할 수 없다. 회사의 신규 증자나 자금조달도 아니며, 사전 거래계획에 따른 신고이므로 사업 전망 악화의 근거로 단정하기 어렵다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "Quantinuum Form 144 (Rajeeb Hazra 매각 예정 신고)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2136924/000195004726012495/primary_doc.xml",
+          "published_date": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}
