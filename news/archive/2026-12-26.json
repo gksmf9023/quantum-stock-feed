@@ -1,0 +1,45 @@
+{
+  "report_date": "2026-12-26",
+  "generated_at": "2026-12-26T05:59:55+09:00",
+  "window_start": "2026-12-25T06:02:45+09:00",
+  "window_end": "2026-12-26T05:59:55+09:00",
+  "status": "ready",
+  "checked_company_ids": [
+    "ionq",
+    "quantinuum",
+    "rigetti-computing",
+    "d-wave-quantum",
+    "infleqtion",
+    "xanadu",
+    "quantum-computing-inc",
+    "qc-technologies",
+    "horizon-quantum",
+    "sealsq",
+    "arqit-quantum",
+    "btq-technologies",
+    "quantum-emotion",
+    "iqm-quantum-computers",
+    "pasqal",
+    "psiquantum"
+  ],
+  "unavailable_company_ids": [],
+  "items": [
+    {
+      "id": "57e74111bb01abdad9b4",
+      "company_ids": [
+        "pasqal"
+      ],
+      "headline": "PSQL, Fresnel 실기에서 학습과 연속 예측 시연",
+      "summary": "사실: 12월 24일 Quantum.world가 Pasqal 연구진이 참여한 12월 23일 사전 공개 논문(arXiv:2612.39327)을 보도했다. 연구진은 48개 원자를 8개씩 6개 그룹으로 나눠 Fresnel에서 학습과 연속 예측을 수행했다고 보고했다. 각 단계에서 직전 예측값을 다음 입력으로 사용했다. 연구진은 단계마다 측정을 10회 반복해 6개 그룹에서 총 60개 측정값을 얻었다고 밝혔다.",
+      "analysis": "60개 측정값으로 기존 방식과 비슷한 길이의 예측이 가능했다는 비교는 특정 모의실험 조건에 한정된다. 실제 장비에서 기존 방식보다 성능이 높거나 비용이 낮다는 증거는 아니다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "Quantum.world · Pasqal Fresnel 예측 실험 및 연구 원문 링크",
+          "url": "https://quantum.world/news/rydberg-reservoir-sampling-overhead-forecasting",
+          "published_date": "2026-12-24"
+        }
+      ]
+    }
+  ]
+}
