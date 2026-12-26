@@ -1,0 +1,45 @@
+{
+  "report_date": "2026-12-27",
+  "generated_at": "2026-12-27T06:05:32+09:00",
+  "window_start": "2026-12-26T05:59:55+09:00",
+  "window_end": "2026-12-27T06:05:32+09:00",
+  "status": "ready",
+  "checked_company_ids": [
+    "ionq",
+    "quantinuum",
+    "rigetti-computing",
+    "d-wave-quantum",
+    "infleqtion",
+    "xanadu",
+    "quantum-computing-inc",
+    "qc-technologies",
+    "horizon-quantum",
+    "sealsq",
+    "arqit-quantum",
+    "btq-technologies",
+    "quantum-emotion",
+    "iqm-quantum-computers",
+    "pasqal",
+    "psiquantum"
+  ],
+  "unavailable_company_ids": [],
+  "items": [
+    {
+      "id": "eeb11fba0502291813c9",
+      "company_ids": [
+        "quantinuum"
+      ],
+      "headline": "QNT, Helios-1 최대 96큐비트로 스핀 유리 전이 관측",
+      "summary": "사실: Quantum.world는 12월 25일(UTC) Quantinuum의 Helios-1을 이용한 실험을 보도했다. 연구진은 12월 24일 공개한 사전 논문(arXiv:2612.40139)에서 고전 컴퓨터로 학습한 회로를 최대 96큐비트에서 실행했다고 밝혔다. 연구진은 모형의 목표 온도를 낮추자 상자성 상태에서 양자 스핀 유리 상태로 전이하는 현상이 나타났고, 그 결과가 양자 몬테카를로 계산과 일치했다고 보고했다.",
+      "analysis": "낮춘 것은 장비 온도가 아니라 모형의 온도다. 96큐비트 실험은 무작위 상호작용 배치 한 가지에 한정됐다. 이 결과만으로 다른 배치에서도 같은 전이가 나타나거나 고전 계산보다 빠르다고 결론 내릴 수 없다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "Quantum.world · Helios-1 스핀 유리 실험 및 논문 원문 링크",
+          "url": "https://quantum.world/news/quantinuum-helios-spin-glass-transition",
+          "published_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
+}

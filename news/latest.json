@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "last_attempt": {
-    "at": "2026-12-25T21:00:34.548594+00:00",
+    "at": "2026-12-26T21:05:56.798949+00:00",
     "status": "ready",
     "reason": null
   },
@@ -88,10 +88,10 @@
     }
   ],
   "briefing": {
-    "report_date": "2026-12-26",
-    "generated_at": "2026-12-26T05:59:55+09:00",
-    "window_start": "2026-12-25T06:02:45+09:00",
-    "window_end": "2026-12-26T05:59:55+09:00",
+    "report_date": "2026-12-27",
+    "generated_at": "2026-12-27T06:05:32+09:00",
+    "window_start": "2026-12-26T05:59:55+09:00",
+    "window_end": "2026-12-27T06:05:32+09:00",
     "status": "ready",
     "checked_company_ids": [
       "ionq",
@@ -114,19 +114,19 @@
     "unavailable_company_ids": [],
     "items": [
       {
-        "id": "57e74111bb01abdad9b4",
+        "id": "eeb11fba0502291813c9",
         "company_ids": [
-          "pasqal"
+          "quantinuum"
         ],
-        "headline": "PSQL, Fresnel 실기에서 학습과 연속 예측 시연",
-        "summary": "사실: 12월 24일 Quantum.world가 Pasqal 연구진이 참여한 12월 23일 사전 공개 논문(arXiv:2612.39327)을 보도했다. 연구진은 48개 원자를 8개씩 6개 그룹으로 나눠 Fresnel에서 학습과 연속 예측을 수행했다고 보고했다. 각 단계에서 직전 예측값을 다음 입력으로 사용했다. 연구진은 단계마다 측정을 10회 반복해 6개 그룹에서 총 60개 측정값을 얻었다고 밝혔다.",
-        "analysis": "60개 측정값으로 기존 방식과 비슷한 길이의 예측이 가능했다는 비교는 특정 모의실험 조건에 한정된다. 실제 장비에서 기존 방식보다 성능이 높거나 비용이 낮다는 증거는 아니다.",
+        "headline": "QNT, Helios-1 최대 96큐비트로 스핀 유리 전이 관측",
+        "summary": "사실: Quantum.world는 12월 25일(UTC) Quantinuum의 Helios-1을 이용한 실험을 보도했다. 연구진은 12월 24일 공개한 사전 논문(arXiv:2612.40139)에서 고전 컴퓨터로 학습한 회로를 최대 96큐비트에서 실행했다고 밝혔다. 연구진은 모형의 목표 온도를 낮추자 상자성 상태에서 양자 스핀 유리 상태로 전이하는 현상이 나타났고, 그 결과가 양자 몬테카를로 계산과 일치했다고 보고했다.",
+        "analysis": "낮춘 것은 장비 온도가 아니라 모형의 온도다. 96큐비트 실험은 무작위 상호작용 배치 한 가지에 한정됐다. 이 결과만으로 다른 배치에서도 같은 전이가 나타나거나 고전 계산보다 빠르다고 결론 내릴 수 없다.",
         "importance": "normal",
         "sources": [
           {
-            "title": "Quantum.world · Pasqal Fresnel 예측 실험 및 연구 원문 링크",
-            "url": "https://quantum.world/news/rydberg-reservoir-sampling-overhead-forecasting",
-            "published_date": "2026-12-24"
+            "title": "Quantum.world · Helios-1 스핀 유리 실험 및 논문 원문 링크",
+            "url": "https://quantum.world/news/quantinuum-helios-spin-glass-transition",
+            "published_date": "2026-12-25"
           }
         ]
       }
