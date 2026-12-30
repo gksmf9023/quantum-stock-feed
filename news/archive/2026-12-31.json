@@ -1,0 +1,50 @@
+{
+  "report_date": "2026-12-31",
+  "generated_at": "2026-12-31T05:59:39+09:00",
+  "window_start": "2026-12-30T05:59:57+09:00",
+  "window_end": "2026-12-31T05:59:39+09:00",
+  "status": "ready",
+  "checked_company_ids": [
+    "ionq",
+    "quantinuum",
+    "rigetti-computing",
+    "d-wave-quantum",
+    "infleqtion",
+    "xanadu",
+    "quantum-computing-inc",
+    "qc-technologies",
+    "horizon-quantum",
+    "sealsq",
+    "arqit-quantum",
+    "btq-technologies",
+    "quantum-emotion",
+    "iqm-quantum-computers",
+    "pasqal",
+    "psiquantum"
+  ],
+  "unavailable_company_ids": [],
+  "items": [
+    {
+      "id": "d01b13f0029f0f69a259",
+      "company_ids": [
+        "quantum-emotion"
+      ],
+      "headline": "QNC, Plurilock 인수에 따른 워런트 승계·행사 조건 공시",
+      "summary": "사실: Quantum eMotion은 12월 29일 미국 현지 기준 Form 6-K를 제출했다. 첨부된 11월 24일 보충계약에 따르면 QNC가 Plurilock의 워런트 의무를 승계했다. 조정 전 기준으로 워런트 1개를 행사하면 Plurilock 주식 1주 대신 QNC 보통주 0.0763주와 현금 0.084캐나다달러를 받는다.",
+      "analysis": "기존 계약의 1,200만 개는 최초 발행 한도이지 현재 미행사 잔량이 아니다. 이번 공시만으로 실제 행사 규모나 희석률을 확정할 수 없으며, 신규 자금조달 발표도 아니다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "SEC · Quantum eMotion Form 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/2106613/000110465926141357/tm2632851d1_6k.htm",
+          "published_date": "2026-12-29"
+        },
+        {
+          "title": "SEC · 워런트 원계약 및 보충계약, 첨부 99.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/2106613/000110465926141357/tm2632851d1_ex99-1.htm",
+          "published_date": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
