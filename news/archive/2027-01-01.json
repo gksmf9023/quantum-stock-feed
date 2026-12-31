@@ -1,0 +1,84 @@
+{
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01T06:05:06+09:00",
+  "window_start": "2026-12-31T05:59:39+09:00",
+  "window_end": "2027-01-01T06:05:06+09:00",
+  "status": "ready",
+  "checked_company_ids": [
+    "ionq",
+    "quantinuum",
+    "rigetti-computing",
+    "d-wave-quantum",
+    "infleqtion",
+    "xanadu",
+    "quantum-computing-inc",
+    "qc-technologies",
+    "horizon-quantum",
+    "sealsq",
+    "arqit-quantum",
+    "btq-technologies",
+    "quantum-emotion",
+    "iqm-quantum-computers",
+    "pasqal",
+    "psiquantum"
+  ],
+  "unavailable_company_ids": [],
+  "items": [
+    {
+      "id": "1a7495382c378bce7248",
+      "company_ids": [
+        "iqm-quantum-computers"
+      ],
+      "headline": "IQMX, 워런트 행사로 자기주식 148,593주 이전",
+      "summary": "사실: IQM은 12월 31일 공시에서 2026년 53주차에 워런트 행사자에게 자기주식 148,593주를 넘겼다고 밝혔다. 주당 행사가는 11.50달러(USD), 총 납입액은 1,708,819.50달러(USD)다. 이전 후 회사가 보유한 자기주식은 62,678,953주다.",
+      "analysis": "신주 발행이 아니라 기존 자기주식의 이전이다. 총발행주식 수는 그대로지만 자기주식을 제외한 주식 수는 늘어난다. 계약상 최대 행사 가능 수량을 현재 미행사 잔량으로 볼 수는 없다.",
+      "importance": "high",
+      "sources": [
+        {
+          "title": "IQM · 2026년 53주차 자기주식 이전 공시",
+          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428834/0/en/transfer-of-iqm-quantum-computers-plc-s-own-shares-during-week-53-2026.html",
+          "published_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "1821a19e1897f331d50b",
+      "company_ids": [
+        "pasqal"
+      ],
+      "headline": "PSQL, 레이몽 이사 지주회사에 15,529,976주 이전·실질 지분 10.5% 유지",
+      "summary": "사실: 12월 30일 미국 현지 기준 지분 공시에 따르면 Pasqal의 조르주올리비에 레이몽 이사는 12월 22일 본인이 지배하는 Plancton에 보통주 15,529,976주를 현물출자했다. 직접 보유 6,655,704주와 Plancton 보유분, 60일 내 행사 가능한 권리 45,472주를 합친 실질 보유분은 22,231,152주(10.5%)다. 의결권과 처분권도 유지됐다.",
+      "analysis": "직접 보유에서 간접 보유로 바뀐 거래다. Plancton의 7.3%는 이사의 10.5%에 이미 포함되므로 합산하면 안 된다. 두 공시는 같은 거래를 다룬다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "SEC · Plancton 및 Reymond 공동 Schedule 13D",
+          "url": "https://www.sec.gov/Archives/edgar/data/2119292/000119312526515404/xslSCHEDULE_13D_X02/primary_doc.xml",
+          "published_date": "2026-12-30"
+        },
+        {
+          "title": "SEC · Reymond Schedule 13G/A",
+          "url": "https://www.sec.gov/Archives/edgar/data/2119292/000119312526515394/xslSCHEDULE_13G_X02/primary_doc.xml",
+          "published_date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "2def27ea5f7a1a45d8df",
+      "company_ids": [
+        "sealsq"
+      ],
+      "headline": "LAES, CFO 주식매수선택권 10만 개 행사 공시 정정",
+      "summary": "사실: SEALSQ의 CFO 존 오하라는 12월 30일 미국 현지 기준 Form 4/A에서 2026년 3월 30일 행사한 직원 주식매수선택권 10만 개를 파생증권 취득으로 잘못 기재해 처분으로 정정했다고 밝혔다.",
+      "analysis": "12월에 추가로 옵션을 행사했다는 뜻이 아니다. 정정 대상은 기존 옵션의 거래 분류이며, 보통주 10만 주를 장내 매도했다는 의미도 아니다.",
+      "importance": "normal",
+      "sources": [
+        {
+          "title": "SEC · SEALSQ CFO Form 4/A",
+          "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211028126000033/xslF345X06/form4a-12302026_041201.xml",
+          "published_date": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
